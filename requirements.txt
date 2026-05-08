@@ -1,0 +1,10 @@
+torch
+torchaudio
+torch-geometric
+numpy
+scipy
+matplotlib
+librosa
+soundfile
+tqdm
+networkx
